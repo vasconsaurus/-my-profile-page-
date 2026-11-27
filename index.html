@@ -3,9 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=
-    , initial-scale=1.0">
-    <meta name="description" content="Manu Vasconcelos' GitHub Profile (fullstack programmer)">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Manu Vasconcelos' GitHub Profile (software engineer)">
 
 
     <link rel="stylesheet" type="text/css" href="style.css">
@@ -25,8 +24,8 @@
 
       <h1>Hi! I'm Manu.</h1>
       <p>
-        Currently a back-end software engineer, dabbling in devops and the front-end.
-        Formerly a graphic designer. I believe design and engineering are closely related. 
+        Currently a software engineer, mostly on the back-end, dabbling in devops and the front-end.
+        Formerly a graphic designer. I believe design and engineering are closely related.
         What makes me passionate about software engineering is how projects can be almost living things, ever-evolving and changing.
       </p>
     </section>
@@ -36,41 +35,56 @@
     <!--Main About Me Section-->
     <section class="about-section">
       <h2>about me</h2>
-         <div  class="about__item">
-          <h3>backend software engineer @ meedan</h3>
-          <p>I currently work for Meedan, a non-profit based in the US with an all remote team. My main work is on the backend of our Open-Source project, <a href="https://github.com/meedan/check" target='_blank'>Check</a>, but I also work on a few projects with Devops, and on our React Frontend as well.</p>
-        </div>       
-        <div  class="about__item">
+        <div class="about-section__item">
+          <h3>software engineer @ meedan</h3>
+          <p>
+            I work for Meedan, a non-profit with an all remote team, building tools that help communities access reliable information.
+            Most of that work is done through <a href="https://github.com/meedan/suwali-open" target='_blank'>Suwali</a>.
+            I work across our Rails API and React frontend, with a soft spot for security and performance.
+          </p>
+          <p>
+            Before that I spent a few years on <a href="https://github.com/meedan/check" target='_blank'>Check</a>, our open-source fact-checking platform, and on Pender, the service behind its link previews.
+          </p>
+        </div>
+        <div class="about-section__item">
           <h3>open source</h3>
           <p>
             During 2022's second semester I contributed to Ruby for Good's <a href="https://github.com/rubyforgood/casa/" target='_blank'>Casa</a> project.
-            It was a great experience. It got me to participate in Hacktoberfest and try out for Outreachy. I hope to get back to it at some point.
+            It was a great experience. It got me to participate in Hacktoberfest and try out for Outreachy, and ignited my deep respect for the FOSS community.
+            These days most of my open-source work happens at Meedan, where most of our code is public.
           </p>
         </div>
-        <div class="about__item">
+        <div class="about-section__item">
+          <h3>mentoring</h3>
+          <p>
+            I have informally mentored a colleague at Meedan, through ongoing conversations focused on career growth.
+            It's been rewarding, and it keeps me reflecting on my own path too.
+          </p>
+        </div>
+        <div class="about-section__item">
           <h3>lightning talk</h3>
           <p>
-            I had the opportunity to attend RubyConf as a scholar, and present a lightning talk on the similarities between software engineering and graphic design. 
+            I had the opportunity to attend RubyConf as a scholar, and present a lightning talk on the similarities between software engineering and graphic design.
             It's all about communicating through media after all, be it paper, a wall, your computer or smartphone.
             You can watch it on <a href="https://www.youtube.com/watch?v=4WC3d3SGIUk&t=690s" target='_blank'>Ruby Central's channel</a>.
           </p>
-          <div  class="about-section__item">
-            <h3>my tiny project</h3>
-            <p>
-              A small Rails app to help me track which produce is in season.
-              I deployed it to production setting up a droplet on Digital Ocean, configuring and installing everything myself.
-              Though a tiny project, and currently paused, it holds a special place in my heart.
-            </p>
-          </div>   
+        </div>
+        <div class="about-section__item">
+          <h3>my tiny project</h3>
+          <p>
+            A <a href="https://github.com/vasconsaurus/produce_in_season" target='_blank'>small Rails app</a> I built to track which produce is in season.
+            I deployed it to production myself, setting up a droplet on Digital Ocean and configuring everything by hand.
+            It's retired now, but it was my first app in production and it still holds a special place in my heart.
+          </p>
         </div>
 
       </section>
-      
+
       <hr>
 
       <!--Secondary About Me Section-->
     <section class="about-section">
-      <h2> and some other things about me</h2>    
+      <h2> and some other things about me</h2>
         <div class="about-section__item">
           <h3>graphic design</h3>
           <p>If you want to check out my <a href="https://manuvasconcelos.myportfolio.com/" target='_blank'>old design work</a>.</p>
@@ -83,7 +97,7 @@
           <h3>mein deutsch ist kaputt</h3>
           <p>
             Despite having zero german relatives, I went to a german school.
-            Nowadays I like to say 'Mein Deutsch ist kaputt', though I'm trying to catch up on vocabulary by playing <a href="https://6mal5.com/" target='_blank'>wordle in german</a>.
+            Nowadays I like to say 'Mein Deutsch ist kaputt', though I was pleasantly surprised I could still hold conversations when visiting Berlin in 2025.
           </p>
         </div>
     </section>
@@ -91,9 +105,10 @@
     <!--Social Section-->
     <section class="social-section">
       <ul>
-        <li><a href="https://github.com/vasconsaurus" id="profile-link" target="_blank"><i class="fa-brands fa-github"></i></a></li>
-        <li><a href="https://www.linkedin.com/in/manu-vasconcelos/" id="profile-link" target="_blank"><i class="fa-brands fa-linkedin"></i></a></li>
+        <li><a href="https://github.com/vasconsaurus" class="profile-link" target="_blank"><i class="fa-brands fa-github"></i></a></li>
+        <li><a href="https://www.linkedin.com/in/manu-vasconcelos/" class="profile-link" target="_blank"><i class="fa-brands fa-linkedin"></i></a></li>
       </ul>
     </section>
   </main>
 </body>
+</html>
